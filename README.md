@@ -1,154 +1,160 @@
 <div align="center">
 
-# Ahmed Galal
-
-### Software Developer | Founder of MADAR
-
-Building ideas into real-world solutions.
-
-<p>
-  <a href="https://github.com/medogalal-prog">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/Founder-MADAR-black?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Always-Learning-blue?style=for-the-badge" />
-</p>
-
-</div>
-
----
-
-## 👋 About Me
-
-Hey! I'm **Ahmed Galal**, a Computer Science student, software developer, and technology enthusiast from Egypt.
-
-I enjoy turning ideas into practical digital solutions, exploring new technologies, and building projects that solve real-world problems.
-
-I'm also the founder of **MADAR**, a technology startup focused on developing innovative software solutions and digital products.
-
-- 🎓 Computer Science Student.
-- 💻 Interested in Software Development and Technology.
-- 🚀 Founder of [MADAR](#).
-- 🧠 Exploring Data Analysis and Software Engineering.
-- 🔨 Building projects and learning through hands-on experience.
-- 🌍 Based in Egypt.
-
-> I believe that every great product starts with a simple idea and the willingness to build it.
-
----
-
-## 🚀 What I'm Working On
-
-- **MADAR** — Building a technology company focused on meaningful digital solutions.
-- **SADA (صَدى)** — A community reporting platform designed to help improve local communities.
-- **Personal Growth** — Improving my programming, problem-solving, and analytical skills.
-
----
-
-## 🛠️ Tech Stack
-
-### Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,cpp,python" />
-</p>
-
-### Frameworks & Libraries
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind" />
-</p>
-
-### Tools & Platforms
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,figma,n8n" />
-</p>
-
-### Currently Exploring
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,mysql" />
-</p>
-
-- Data Analysis
-- Excel
-- Power BI
-- SQL
-- Software Engineering
-
----
-
-## 🌟 Featured Projects
-
-### 🥣 Balilla
-
-A website built around a simple idea: bringing a traditional Egyptian food experience into a modern digital interface.
-
-- HTML
-- CSS
-- JavaScript
-
-[Repository](https://github.com/medogalal-prog/Balilla) · [Live Demo](https://medogalal-prog.github.io/Balilla/)
-
----
-
-### 🥗 Fresh Box
-
-A food ordering project with automated workflows connecting the website, Google Sheets, Telegram, and email notifications.
-
-- React
-- Vite
-- n8n
-- Google Sheets
-
-[Repository](https://github.com/medogalal-prog/Fresh-Box)
-
----
-
-### 📢 SADA | صَدى
-
-A smart community reporting platform that aims to connect citizens with local authorities through organized issue reporting and tracking.
-
-**Built as a project under MADAR.**
-
-*Currently under development.*
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=medogalal-prog&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=medogalal-prog&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,50:292929,100:555555&height=200&section=header&text=Ahmed%20Galal&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Building%20Ideas%20Into%20Technology&descAlignY=60&descSize=17" width="100%" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=medogalal-prog&theme=tokyonight&hide_border=true" />
+<a href="https://www.linkedin.com/in/ahmed-galal-1307b837a">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-333333?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/medogalal-prog">
+  <img src="https://img.shields.io/badge/GitHub-Follow-333333?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=AAAAAA&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Software+Development+Enthusiast;Founder+of+MADAR;Learning.+Building.+Experimenting." />
 
 </div>
 
 ---
 
-## 🤝 Let's Connect
+## `01` — A Little About Me
 
-I'm always open to learning, sharing ideas, and connecting with people who love building things.
+Hey! I'm **Ahmed Galal**.
 
-<p align="center">
-  <a href="https://github.com/medogalal-prog">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
+I'm a Computer Science student interested in building technology that solves real problems.
+
+I enjoy turning ideas into working products, exploring new technologies, and learning by building.
+
+- Founder of **MADAR** — a technology startup.
+- Interested in Software Development and Software Engineering.
+- Exploring Data Analysis and Business Intelligence.
+- Always experimenting with new ideas and technologies.
+
+> I believe the best way to learn technology is to build with it.
+
+---
+
+## `02` — What I'm Building
+
+<table>
+<tr>
+<td width="50%">
+
+### ◈ MADAR
+
+A technology company focused on building innovative solutions, software products, and systems that solve real-world problems.
+
+**Status:** Building
+
+</td>
+<td width="50%">
+
+### ◈ SADA | صَدى
+
+A community reporting platform designed to help identify, organize, and track local problems.
+
+**Status:** Under Development
+
+</td>
+</tr>
+</table>
+
+---
+
+## `03` — Selected Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### 🍲 Balilla
+
+An Arabic food website built around a traditional Egyptian food concept.
+
+[View Repository ↗](https://github.com/medogalal-prog/Balilla)
+
+[Live Demo ↗](https://medogalal-prog.github.io/Balilla/)
+
+</td>
+<td width="50%">
+
+### 🥗 Fresh Box
+
+A food ordering platform with workflow automation and integrations using n8n.
+
+[View Repository ↗](https://github.com/medogalal-prog/Fresh-Box)
+
+</td>
+</tr>
+</table>
+
+---
+
+## `04` — My Tech Stack
 
 <div align="center">
 
-### Thanks for visiting! 👋
+### Development
 
-*Keep building. Keep learning. Keep creating.*
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind,cpp,python&theme=dark" />
+
+### Tools & Workflow
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,figma&theme=dark" />
+
+### Currently Exploring
+
+<img src="https://img.shields.io/badge/SQL-Learning-333333?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/Power%20BI-Learning-333333?style=for-the-badge&logo=powerbi&logoColor=white" />
+<img src="https://img.shields.io/badge/Excel-Learning-333333?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+<img src="https://img.shields.io/badge/Data%20Analysis-Exploring-333333?style=for-the-badge" />
+
+</div>
+
+---
+
+## `05` — GitHub Activity
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=medogalal-prog&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=AAAAAA&text_color=CCCCCC&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=medogalal-prog&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=CCCCCC" />
+
+<br/><br/>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=medogalal-prog&hide_border=true&background=0D1117&ring=AAAAAA&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777" />
+
+</div>
+
+---
+
+## `06` — Beyond The Code
+
+I'm interested in more than just writing code.
+
+I enjoy:
+- Exploring startup ideas and building products.
+- Understanding how technology can improve businesses.
+- Working with teams and sharing knowledge.
+- Learning new concepts and applying them through projects.
+
+---
+
+<div align="center">
+
+### Let's Connect & Build Something.
+
+<a href="https://www.linkedin.com/in/ahmed-galal-1307b837a">
+  <img src="https://img.shields.io/badge/Let's%20Connect-LinkedIn-white?style=for-the-badge&logo=linkedin&logoColor=black" />
+</a>
+
+<br/><br/>
+
+**Think. Build. Learn. Repeat.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:555555,50:292929,100:111111&height=100&section=footer" width="100%" />
 
 </div>
